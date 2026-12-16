@@ -1,0 +1,83 @@
+*{box-sizing:border-box}
+body{margin:0;color:#071d40;font:17px/1.6 "Segoe UI",Arial,sans-serif}
+.wrap{width:min(1160px,88%);margin:auto}
+.bar,nav,.actions,.stage{display:flex;align-items:center}
+.bar,.stage{justify-content:space-between}
+header .bar{min-height:94px}
+header img{display:block;width:218px;height:auto}
+nav,.actions{gap:clamp(18px,3vw,46px);font-size:16px;font-weight:600}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:5px}
+a:focus-visible{outline:3px solid #ff982a;outline-offset:4px}
+.skip{position:absolute;left:1rem;top:-8rem;background:white;padding:1rem;z-index:2}
+.skip:focus{top:.5rem}
+header nav a:last-child{color:#0055c9}
+.hero,#partners,footer{background:#061932;color:white}
+.hero{overflow:hidden;background:radial-gradient(ellipse at 78% 42%,#08336d 0,transparent 51%),linear-gradient(115deg,#05162e,#062349)}
+.stage{position:relative;min-height:clamp(530px,44vw,640px)}
+.intro{position:relative;z-index:1;padding:72px 0}
+.globe{position:absolute;right:-6%;width:56%;height:auto}
+.label{display:flex;align-items:center;gap:12px;font-size:12px;text-transform:uppercase;color:#005ad7;letter-spacing:1.8px;font-weight:700}
+.label:before{content:"";width:28px;height:2px;background:currentColor}
+.hero .label,#partners .label,#partners .mail{color:#73deff}
+b{font-weight:400;color:#578ab8}
+h1,h2,h3{line-height:1.09;margin:0;letter-spacing:-.045em}
+h1{font-size:clamp(50px,5.4vw,77px);margin:25px 0 22px;font-weight:650}
+em{font-style:normal;color:#84deff}
+p{color:#405570;margin:14px 0 22px}
+.intro p{max-width:min(485px,42vw);color:#dae6f5;font-size:clamp(17px,1.37vw,20px)}
+.actions{margin-top:34px;flex-wrap:wrap}
+.actions span,header nav span{margin-left:7px}
+.primary{background:#0861e4;padding:14px 23px;border-radius:7px;color:white}
+.primary:hover{background:#064eb8;text-decoration:none}
+.block{padding:clamp(56px,6vw,90px) 0}
+h2{font-size:clamp(34px,3.45vw,50px);margin:17px 0 26px}
+h3{font-size:23px;letter-spacing:-.025em}
+.columns,.split{display:grid;gap:5%}
+.columns{grid-template-columns:repeat(3,1fr);margin-top:44px}
+.columns article,.list article,.policies{border-top:1px solid #cedceb;padding-top:25px}
+.columns svg{width:36px;height:36px;stroke:#005ce0;fill:none;stroke-width:1.7;stroke-linejoin:round;margin:0 0 20px}
+article p{margin-bottom:0}
+.tint{background:#f2f7fd}
+.split{grid-template-columns:40% 1fr;gap:9%}
+.split p:first-child{margin-top:0}
+.list article:first-child{padding:0;border:0}
+.list article+article{margin-top:24px}
+#partners p{color:#dbe6f7}
+.mail,.policies a{display:inline-block;max-width:100%;overflow-wrap:anywhere;color:#0056c9;text-decoration:underline;text-underline-offset:4px}
+.mail{font-size:clamp(16px,1.6vw,22px);font-weight:600}
+#about h3{margin:28px 0 8px}
+.policies{padding:20px 0 50px;font-size:15px}
+.policies p{max-width:92ch;margin:10px 0}
+.policies h3{font-size:19px;margin:28px 0 12px}
+footer .bar{padding:32px 0;flex-wrap:wrap;gap:20px}
+footer .bar,footer nav{font-size:14px}
+nav{flex-wrap:wrap}
+@media(max-width:950px){
+header img{width:178px}
+.intro .label{font-size:10px;letter-spacing:1px;gap:7px}
+.actions{gap:18px;font-size:14px}
+.globe{right:-10%}
+.split{gap:5%}
+}
+@media(max-width:760px){
+.wrap{width:89%}
+header .bar{flex-direction:column;gap:10px;padding:12px 0 16px}
+header nav{width:100%;justify-content:space-between;gap:5px;font-size:clamp(12px,3.3vw,15px)}
+header nav span,.intro .label:before{display:none}
+.stage{display:block;text-align:center}
+.intro{padding:50px 0 0}
+.intro .label,.actions{justify-content:center}
+.intro .label{font-size:clamp(8px,2.5vw,11px);letter-spacing:.075em;gap:5px}
+h1{font-size:clamp(35px,10.75vw,64px);margin:19px 0}
+.intro p{max-width:460px;margin:auto;font-size:16px}
+.actions{margin-top:26px;gap:16px;font-size:clamp(12px,3.35vw,15px)}
+.primary{padding:12px 15px}
+.actions span{margin-left:2px}
+.globe{display:block;position:relative;width:min(100%,420px);margin:12px auto;right:auto}
+.columns,.split{grid-template-columns:1fr;gap:28px}
+.columns{margin-top:28px}
+.columns svg{margin-bottom:10px}
+.split h2{margin-bottom:10px}
+footer nav{gap:14px}
+}
